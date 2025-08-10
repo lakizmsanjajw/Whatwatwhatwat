@@ -1,0 +1,38 @@
+-- c00lkidd 2025 Style Executor (Obfuscated)
+local a=game:GetService("\80\108\97\121\101\114\115")local b=a.LocalPlayer
+local c=Instance.new("\83\99\114\101\101\110\71\117\105")c.Name="\67\111\111\108\107\105\100\100\69\120\101\99\117\116\111\114"c.ResetOnSpawn=false
+c.Parent=game.CoreGui
+local d=Instance.new("\70\114\97\109\101",c)d.Size=UDim2.new(0,600,0,300)d.Position=UDim2.new(0.5,-300,0.5,-150)d.BackgroundColor3=Color3.fromRGB(0,0,0)d.BorderSizePixel=0
+local e=Instance.new("\85\73\83\116\114\111\107\101",d)e.Thickness=2
+e.Color=Color3.fromRGB(255,0,0)
+local f=Instance.new("\84\101\120\116\66\117\116\116\111\110",d)f.Size=UDim2.new(1,0,0,30)f.Position=UDim2.new(0,0,0,0)f.BackgroundColor3=Color3.fromRGB(105,139,105)
+f.Text="\65\117\116\111\32\85\115\101\114\110\97\109\101\32\70\105\108\108"f.TextColor3=Color3.new(1,1,1)f.Font=Enum.Font.SourceSansBold
+f.TextSize=18
+local g=Instance.new("\84\101\120\116\66\111\120",d)g.Size=UDim2.new(1,0,0,200)g.Position=UDim2.new(0,0,0,30)g.BackgroundColor3=Color3.fromRGB(0,0,0)g.TextColor3=Color3.fromRGB(255,255,255)
+g.ClearTextOnFocus=false
+g.MultiLine=true
+g.Text="\114\101\113\117\105\114\101\40\50\56\52\53\57\50\57\48\50\48\41\46\111\111\103\97\40\34\99\111\111\108\107\105\110\103\34\41"
+g.TextSize=18
+g.Font=Enum.Font.Code
+g.TextXAlignment=Enum.TextXAlignment.Left
+g.TextYAlignment=Enum.TextYAlignment.Top
+local function h(i,j,k)local l=Instance.new("\84\101\120\116\66\117\116\116\111\110",d)l.Size=UDim2.new(0.25,-2,0,30)l.Position=j
+l.BackgroundColor3=Color3.fromRGB(0,0,0)
+local m=Instance.new("\85\73\83\116\114\111\107\101",l)m.Thickness=2
+m.Color=Color3.fromRGB(255,0,0)
+l.Text=i
+l.TextColor3=Color3.new(1,1,1)
+l.Font=Enum.Font.SourceSansBold
+l.TextSize=16
+l.MouseButton1Click:Connect(k)
+return l
+end
+h("\69\120\101\99\117\116\101",UDim2.new(0,0,1,-30),function()local n=g.Text
+local o,p=loadstring(n)if o then o()else warn("\69\114\114\111\114\32\105\110\32\115\99\114\105\112\116\58 "..p)end end)
+h("\67\108\101\97\114",UDim2.new(0.25,0,1,-30),function()g.Text=""end)
+h("\82\101\115\101\116\32\67\104\97\114\97\99\116\101\114",UDim2.new(0.5,0,1,-30),function()b.Character:BreakJoints()end)
+local q=false
+h("\66\111\100\121\32\84\121\112\101\32\83\119\105\116\99\104",UDim2.new(0.75,0,1,-30),function()q=not q
+game:GetService("\80\108\97\121\101\114\115"):SetHumanoidDescription(b.Character.Humanoid,Enum.HumanoidRigType[q and "R6"or"R15"])end)
+f.MouseButton1Click:Connect(function()local r=g.Text
+g.Text=r:gsub('%(".*"%)','("'..b.Name..'")')end)
